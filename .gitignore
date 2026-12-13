@@ -1,0 +1,15 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Local environment & secrets
+.env
+.env.*
+
+# Uploaded user files (keep directories via .gitkeep)
+uploads/avatars/*
+!uploads/avatars/.gitkeep
+uploads/stickers/*
+!uploads/stickers/.gitkeep
